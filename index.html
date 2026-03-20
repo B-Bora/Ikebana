@@ -1,0 +1,370 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Ikebana – Beauty in Harmony</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=DM+Sans:wght@300;400;500;600&family=Dancing+Script:wght@600&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="styles.css"/>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            green: {
+              brand: '#009B3A',
+              dark: '#67bd35',
+              light: '#E8F5ED',
+              muted: '#D4EDD9',
+            }
+          },
+          fontFamily: {
+            display: ['Cormorant Garamond', 'serif'],
+            body: ['DM Sans', 'sans-serif'],
+            script: ['Dancing Script', 'cursive'],
+          }
+        }
+      }
+    }
+  </script>
+</head>
+<body class="bg-white font-body overflow-x-hidden">
+
+  <!-- NAV -->
+  <nav id="navbar" class="fixed top-0 left-0 right-0 z-50 transition-all duration-500">
+    <div class="max-w-7xl mx-auto px-6 py-4 flex items-center justify-between">
+      <a href="index.html" class="flex items-center group">
+  <div class="nav-logo-wrap">
+    <img src="assets/logo.png"  alt="Ikebana" class="nav-logo nav-logo-white"/>
+    <img src="assets/logo2.png" alt="Ikebana" class="nav-logo nav-logo-green"/>
+  </div>
+</a>
+      <div class="hidden md:flex items-center gap-8">
+        <a href="index.html" class="nav-link font-body text-sm font-medium uppercase tracking-widest">Home</a>
+        <a href="#story" class="nav-link font-body text-sm font-medium uppercase tracking-widest">Our Story</a>
+        <a href="products.html" class="nav-link font-body text-sm font-medium uppercase tracking-widest">Products</a>
+        <a href="#contact" class="nav-link font-body text-sm font-medium uppercase tracking-widest">Contact</a>
+      </div>
+      <div class="hidden md:flex items-center gap-4">
+        <a href="https://www.instagram.com/ik_ikebana/" target="_blank" class="social-icon" aria-label="Instagram">
+          <svg width="18" height="18" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+        </a>
+        <a href="https://www.facebook.com" target="_blank" class="social-icon" aria-label="Facebook">
+          <svg width="18" height="18" fill="currentColor" viewBox="0 0 24 24"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
+        </a>
+        <a href="https://wa.me/917002530414" target="_blank" class="social-icon" aria-label="WhatsApp">
+          <svg width="18" height="18" fill="currentColor" viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>
+        </a>
+      </div>
+      <!-- Hamburger -->
+      <button id="menu-btn" class="md:hidden p-2 focus:outline-none" aria-label="Menu">
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line mt-1.5"></span>
+        <span class="hamburger-line mt-1.5"></span>
+      </button>
+    </div>
+    <!-- Mobile Menu -->
+    <div id="mobile-menu" class="mobile-menu md:hidden hidden">
+      <div class="px-6 py-4 flex flex-col gap-4">
+        <a href="index.html" class="mobile-nav-link">Home</a>
+        <a href="#story" class="mobile-nav-link">Our Story</a>
+        <a href="products.html" class="mobile-nav-link">Products</a>
+        <a href="#contact" class="mobile-nav-link">Contact</a>
+        <div class="flex gap-4 pt-2">
+          <a href="https://www.instagram.com" target="_blank" class="social-icon-mobile">Instagram</a>
+          <a href="https://www.facebook.com" target="_blank" class="social-icon-mobile">Facebook</a>
+          <a href="https://wa.me/917002530414" target="_blank" class="social-icon-mobile">WhatsApp</a>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero-section relative min-h-screen flex items-center justify-center overflow-hidden">
+    <div class="hero-bg absolute inset-0"></div>
+    <div class="leaf-pattern absolute inset-0 opacity-10"></div>
+    <div class="relative z-10 text-center px-6 max-w-4xl mx-auto">
+      <div class="reveal-up" style="animation-delay:0.1s">
+        <span class="font-script text-white text-xl md:text-2xl">Welcome to</span>
+      </div>
+      <!-- <h1 class="font-display text-6xl md:text-9xl font-light text-white mt-2 reveal-up leading-none" style="animation-delay:0.25s">
+        ikebana
+      </h1> -->
+       <div class="reveal-up flex justify-center mt-6 mb-4" style="animation-delay:0.25s">
+        <img
+          src="assets/logo.png"
+          alt="Ikebana Logo"
+          class="w-48 sm:w-64 md:w-80 lg:w-96 h-auto drop-shadow-2xl"
+          id="logo-img"
+        />
+      </div>
+      <p class="font-body text-white/80 text-base md:text-lg mt-6 max-w-xl mx-auto reveal-up leading-relaxed" style="animation-delay:0.55s">
+        A curated home décor studio born from passion, grown with love. Right here in Jorhat, Assam.
+      </p>
+      <div class="flex flex-col sm:flex-row gap-4 justify-center mt-10 reveal-up" style="animation-delay:0.7s">
+        <a href="#story" class="btn-primary">Discover Our Story</a>
+        <a href="products.html" class="btn-outline">Explore Products</a>
+      </div>
+    </div>
+    <div class="absolute bottom-8 left-1/2 -translate-x-1/2 scroll-indicator">
+      <div class="scroll-dot"></div>
+    </div>
+  </section>
+
+  <!-- TAGLINE STRIP -->
+  <div class="bg-green-brand py-4 overflow-hidden">
+    <div class="marquee-track whitespace-nowrap">
+      <span class="marquee-content font-body text-white text-sm uppercase tracking-widest">
+        ✦ Handcrafted with Love &nbsp;&nbsp; ✦ Local Artistry &nbsp;&nbsp; ✦ Beauty in Every Corner &nbsp;&nbsp; ✦ Made in Jorhat &nbsp;&nbsp; ✦ Handcrafted with Love &nbsp;&nbsp; ✦ Local Artistry &nbsp;&nbsp; ✦ Beauty in Every Corner &nbsp;&nbsp; ✦ Made in Jorhat &nbsp;&nbsp; ✦ Handcrafted with Love &nbsp;&nbsp; ✦ Local Artistry &nbsp;&nbsp; ✦ Beauty in Every Corner &nbsp;&nbsp;
+      </span>
+    </div>
+  </div>
+
+  <!-- STORY SECTION -->
+    <section id="story" class="py-24 md:py-36 px-6 max-w-7xl mx-auto">
+    <div class="grid md:grid-cols-2 gap-16 items-center">
+      <div class="order-2 md:order-1">
+        <span class="section-label reveal-left">Our Founder</span>
+        <h2 class="font-display text-5xl md:text-6xl font-light text-gray-900 mt-3 leading-tight reveal-left" style="animation-delay:0.15s">
+          Meet <em class="text-green-brand">Rumi Bora</em>
+        </h2>
+        <div class="w-16 h-0.5 bg-green-brand mt-6 mb-8 reveal-left" style="animation-delay:0.25s"></div>
+        <p class="font-body text-gray-600 leading-loose text-base md:text-lg reveal-left" style="animation-delay:0.3s">
+          What began as a quiet passion for beautiful spaces has blossomed into something truly special. Rumi Bora, a homemaker from the heart of Guwahati, turned her love for nature and design into <strong class="text-gray-800 font-medium">Ikebana</strong> — a home décor brand as graceful as its name.
+        </p>
+        <p class="font-body text-gray-600 leading-loose text-base md:text-lg mt-4 reveal-left" style="animation-delay:0.4s">
+          Inspired by the Japanese art of flower arrangement, Rumi believes that every home deserves a touch of natural beauty. From her modest studio in Guwahati, she handpicks and curates each piece — flower pots, bird baths, planters, and more — ensuring every item carries a piece of her heart.
+        </p>
+        <p class="font-body text-gray-600 leading-loose text-base md:text-lg mt-4 reveal-left" style="animation-delay:0.5s">
+          Today, Ikebana is more than a shop — it's a story of a woman who dared to dream, crafted with the warmth of Assam and the elegance of timeless design.
+        </p>
+        <div class="mt-8 flex gap-6 reveal-left" style="animation-delay:0.6s">
+          <div class="stat-box">
+            <span class="font-display text-4xl text-green-brand">5+</span>
+            <span class="font-body text-sm text-gray-500 block mt-1">Years of Craft</span>
+          </div>
+          <div class="stat-box">
+            <span class="font-display text-4xl text-green-brand">200+</span>
+            <span class="font-body text-sm text-gray-500 block mt-1">Happy Homes</span>
+          </div>
+          <div class="stat-box">
+            <span class="font-display text-4xl text-green-brand">50+</span>
+            <span class="font-body text-sm text-gray-500 block mt-1">Unique Products</span>
+          </div>
+        </div>
+      </div>
+      <div class="order-1 md:order-2 reveal-right">
+        <div class="founder-card">
+          <div class="founder-image-wrap">
+            <img
+              src="assets/profile.png"
+              alt="Rumi Bora – Founder, Ikebana"
+              class="founder-portrait"
+            />
+            <div class="founder-name-tag">
+              <span class="font-script text-white text-lg leading-none">Rumi Bora</span>
+              <span class="font-body text-white/70 text-xs uppercase tracking-widest mt-0.5 block">Founder, Ikebana</span>
+            </div>
+            <div class="founder-decoration"></div>
+          </div>
+          <div class="founder-quote">
+            <svg class="quote-mark" width="32" height="24" viewBox="0 0 32 24" fill="none">
+              <path d="M0 24V14.4C0 6.4 4.8 1.6 14.4 0L16 3.2C11.2 4.8 8.8 7.2 8 12H14.4V24H0ZM17.6 24V14.4C17.6 6.4 22.4 1.6 32 0L33.6 3.2C28.8 4.8 26.4 7.2 25.6 12H32V24H17.6Z" fill="#009B3A" opacity="0.2"/>
+            </svg>
+            <p class="font-display text-lg italic text-gray-700 mt-2 leading-relaxed">
+              "Every leaf, every petal, every piece I place — it's my way of bringing harmony into the homes of others."
+            </p>
+            <span class="font-script text-green-brand text-base mt-3 block">— Rumi Bora</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- VALUES -->
+  <section class="py-16 bg-green-light">
+    <div class="max-w-7xl mx-auto px-6">
+      <div class="text-center mb-12">
+        <span class="section-label">Our Philosophy</span>
+        <h2 class="font-display text-4xl md:text-5xl font-light text-gray-900 mt-3">What We Stand For</h2>
+      </div>
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+        <div class="value-card reveal-up" style="animation-delay:0.1s">
+          <div class="value-icon">🌿</div>
+          <h3 class="font-display text-2xl text-gray-900 mt-4">Nature-Inspired</h3>
+          <p class="font-body text-gray-600 text-sm mt-3 leading-relaxed">Every piece we create draws inspiration from the natural world, bringing the outdoors in, one beautiful object at a time.</p>
+        </div>
+        <div class="value-card reveal-up" style="animation-delay:0.25s">
+          <div class="value-icon">🤲</div>
+          <h3 class="font-display text-2xl text-gray-900 mt-4">Handpicked with Care</h3>
+          <p class="font-body text-gray-600 text-sm mt-3 leading-relaxed">Rumi personally selects each product, ensuring quality, character, and craftsmanship in every item that leaves the studio.</p>
+        </div>
+        <div class="value-card reveal-up" style="animation-delay:0.4s">
+          <div class="value-icon">🏡</div>
+          <h3 class="font-display text-2xl text-gray-900 mt-4">Made for Your Home</h3>
+          <p class="font-body text-gray-600 text-sm mt-3 leading-relaxed">We believe a home reflects its owner's soul. Our décor helps you tell your unique story through space and beauty.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FEATURED PRODUCTS PREVIEW -->
+  <section class="py-24 px-6 max-w-7xl mx-auto">
+    <div class="text-center mb-16">
+      <span class="section-label">Our Collections</span>
+      <h2 class="font-display text-4xl md:text-5xl font-light text-gray-900 mt-3">A Glimpse of What We Offer</h2>
+      <p class="font-body text-gray-500 mt-3 max-w-xl mx-auto">From terracotta flower pots to ornate bird baths, discover pieces that transform spaces.</p>
+    </div>
+    <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+      <div class="preview-card reveal-up" style="animation-delay:0.1s">
+        <div class="preview-icon">🪴</div>
+        <span class="font-body text-sm text-gray-700 mt-3 block font-medium">Flower Pots</span>
+      </div>
+      <div class="preview-card reveal-up" style="animation-delay:0.2s">
+        <div class="preview-icon">🐦</div>
+        <span class="font-body text-sm text-gray-700 mt-3 block font-medium">Bird Baths</span>
+      </div>
+      <div class="preview-card reveal-up" style="animation-delay:0.3s">
+        <div class="preview-icon">💣</div>
+        <span class="font-body text-sm text-gray-700 mt-3 block font-medium">C4</span>
+      </div>
+      <div class="preview-card reveal-up" style="animation-delay:0.4s">
+        <div class="preview-icon">🌸</div>
+        <span class="font-body text-sm text-gray-700 mt-3 block font-medium">Saplings</span>
+      </div>
+    </div>
+    <div class="text-center mt-12">
+      <a href="products.html" class="btn-primary">View All Products</a>
+    </div>
+  </section>
+
+  <!-- TESTIMONIAL -->
+  <section class="py-20 bg-green-brand relative overflow-hidden">
+    <div class="leaf-pattern-white absolute inset-0 opacity-5"></div>
+    <div class="max-w-4xl mx-auto px-6 text-center relative z-10">
+      <span class="font-script text-green-muted text-2xl">Kind Words</span>
+      <div class="mt-8 testimonial-slider">
+        <div class="testimonial-item active">
+          <svg class="mx-auto mb-6" width="40" height="30" viewBox="0 0 40 30" fill="none">
+            <path d="M0 30V18C0 8 6 2 18 0L20 4C14 6 11 9 10 15H18V30H0ZM22 30V18C22 8 28 2 40 0L42 4C36 6 33 9 32 15H40V30H22Z" fill="white" opacity="0.3"/>
+          </svg>
+          <p class="font-display text-2xl md:text-3xl text-white font-light italic leading-relaxed">"Rumi's flower pots completely transformed my living room. Her eye for beauty is unmatched, truly special pieces!"</p>
+          <span class="font-body text-green-muted text-sm mt-6 block uppercase tracking-widest">— Nasrin Kabir, Jorhat</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- MAP & CONTACT SECTION -->
+  <section id="contact" class="py-24 px-6 max-w-7xl mx-auto">
+    <div class="grid md:grid-cols-2 gap-12 items-start">
+      <div>
+        <span class="section-label">Find Us</span>
+        <h2 class="font-display text-4xl md:text-5xl font-light text-gray-900 mt-3 leading-tight">
+          Visit Our Studio in<br/><em class="text-green-brand">Jorhat</em>
+        </h2>
+        <div class="w-16 h-0.5 bg-green-brand mt-6 mb-8"></div>
+        <div class="space-y-5">
+          <div class="contact-item">
+            <div class="contact-icon">📍</div>
+            <div>
+              <p class="font-body font-medium text-gray-800">Address</p>
+              <p class="font-body text-gray-500 text-sm mt-0.5">Jorhat, Assam, India – 785001</p>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-icon">📞</div>
+            <div>
+              <p class="font-body font-medium text-gray-800">Phone / WhatsApp</p>
+              <a href="tel:+917002530414" class="font-body text-green-brand text-sm mt-0.5 hover:underline">+91 700 253 0414</a>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-icon">🕐</div>
+            <div>
+              <p class="font-body font-medium text-gray-800">Store Hours</p>
+              <p class="font-body text-gray-500 text-sm mt-0.5">Mon – Sat: 10:00 AM – 7:00 PM<br/>Sunday: By Appointment</p>
+            </div>
+          </div>
+        </div>
+        <div class="flex gap-4 mt-8">
+          <a href="https://www.instagram.com" target="_blank" class="social-pill">
+            <svg width="16" height="16" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+            Instagram
+          </a>
+          <a href="https://www.facebook.com" target="_blank" class="social-pill">
+            <svg width="16" height="16" fill="currentColor" viewBox="0 0 24 24"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
+            Facebook
+          </a>
+          <a href="https://wa.me/917002530414" target="_blank" class="social-pill">
+            <svg width="16" height="16" fill="currentColor" viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>
+            WhatsApp
+          </a>
+        </div>
+      </div>
+      <div class="map-container reveal-right mt-10">
+        <div class="map-frame">
+          <iframe
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d374.48744274474035!2d94.20433934407662!3d26.752510736589816!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3746c378e6906c45%3A0xd5c9cfb09aed6b99!2sIkebana!5e0!3m2!1sen!2sin!4v1774030574216!5m2!1sen!2sin" width="600" height="450" style="border:0;" allowfullscreen="true" loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+            width="100%" height="400" style="border:0;" allowfullscreen="" loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade" title="Ikebana Location - Jorhat">
+          </iframe>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="bg-gray-950 text-white py-16 px-6">
+    <div class="max-w-7xl mx-auto">
+      <div class="grid md:grid-cols-3 gap-12 pb-12 border-b border-white/10">
+        <div>
+          <div class="mb-4">
+            <span class="font-display text-3xl font-light text-white">ikebana</span>
+            <span class="font-script text-green-brand block text-sm mt-0.5">Beauty in Harmony</span>
+          </div>
+          <p class="font-body text-gray-400 text-sm leading-relaxed">A home décor studio run with love by Rumi Bora from the heart of Jorhat, Assam.</p>
+          <div class="flex gap-4 mt-5">
+            <a href="https://www.instagram.com" target="_blank" class="footer-social" aria-label="Instagram">
+              <svg width="16" height="16" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+            </a>
+            <a href="https://www.facebook.com" target="_blank" class="footer-social" aria-label="Facebook">
+              <svg width="16" height="16" fill="currentColor" viewBox="0 0 24 24"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
+            </a>
+            <a href="https://wa.me/917002530414" target="_blank" class="footer-social" aria-label="WhatsApp">
+              <svg width="16" height="16" fill="currentColor" viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>
+            </a>
+          </div>
+        </div>
+        <div>
+          <h4 class="font-body text-sm uppercase tracking-widest text-gray-400 mb-5">Quick Links</h4>
+          <ul class="space-y-3">
+            <li><a href="index.html" class="footer-link">Home</a></li>
+            <li><a href="#story" class="footer-link">Our Story</a></li>
+            <li><a href="products.html" class="footer-link">Products</a></li>
+            <li><a href="#contact" class="footer-link">Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="font-body text-sm uppercase tracking-widest text-gray-400 mb-5">Get in Touch</h4>
+          <p class="font-body text-sm text-gray-400 mb-2">📍 Jorhat, Assam, India</p>
+          <p class="font-body text-sm text-gray-400 mb-2">📞 +91 700 253 0414</p>
+          <a href="https://wa.me/917002530414" target="_blank" class="whatsapp-btn">
+            <svg width="16" height="16" fill="currentColor" viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>
+            Chat on WhatsApp
+          </a>
+        </div>
+      </div>
+      <div class="pt-8 flex flex-col md:flex-row justify-between items-center gap-4">
+        <p class="font-body text-xs text-gray-600">© 2026 Ikebana. All rights reserved. Made with 💚 in Jorhat.</p>
+        <p class="font-script text-green-brand text-sm">Beauty in Harmony</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>
